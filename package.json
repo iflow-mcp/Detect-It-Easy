@@ -1,0 +1,28 @@
+{
+  "name": "@iflow-mcp/detect-it-easy",
+  "version": "1.0.0",
+  "description": "MCP server for Detect It Easy (DiE) - A powerful tool for file type identification",
+  "main": "index.js",
+  "bin": {
+    "detect-it-easy-mcp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo 'No build step required for this MCP server'"
+  },
+  "keywords": [
+    "mcp",
+    "detect-it-easy",
+    "file-analysis",
+    "malware-analysis",
+    "file-identification"
+  ],
+  "author": "iflow-mcp",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
